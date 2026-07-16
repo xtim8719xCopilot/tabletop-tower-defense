@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.local
+.DS_Store
+
+# Large binary assets are generated locally via the ComfyUI + Trellis 2 pipeline.
+# Keep the folders (see .gitkeep) but ignore the heavy files by default; remove
+# these lines if you want to commit finished models/audio.
+public/assets/models/*.glb
+public/assets/models/*.gltf
+public/assets/audio/*.mp3
+public/assets/audio/*.ogg
+public/assets/audio/*.wav
